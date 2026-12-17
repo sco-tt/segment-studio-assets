@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "instruments": [
+    {
+      "id": "piano",
+      "name": "Piano",
+      "exercises": [
+        {
+          "id": "major-scales",
+          "type": "scale",
+          "name": "Major scales",
+          "scaleName": "Major",
+          "durationSec": 150,
+          "diagram": "keyboard",
+          "formula": [0, 2, 4, 5, 7, 9, 11, 12],
+          "source": "https://www.pianoscales.org/major.html",
+          "items": [
+            {
+              "key": "C",
+              "notes": ["C", "D", "E", "F", "G", "A", "B", "C"],
+              "fingering": {
+                "lh": [5, 4, 3, 2, 1, 3, 2, 1],
+                "rh": [1, 2, 3, 1, 2, 3, 4, 5]
+              }
+            },
+            {
+              "key": "Db",
+              "altKey": "C#",
+              "notes": ["Db", "Eb", "F", "Gb", "Ab", "Bb", "C", "Db"],
+              "fingering": {
+                "lh": [3, 2, 1, 4, 3, 2, 1, 3],
+                "rh": [2, 3, 1, 2, 3, 4, 1, 2]
+              }
+            },
+            {
+              "key": "D",
+              "notes": ["D", "E", "F#", "G", "A", "B", "C#", "D"],
+              "fingering": {
+                "lh": [5, 4, 3, 2, 1, 3, 2, 1],
+                "rh": [1, 2, 3, 1, 2, 3, 4, 5]
+              }
+            },
+            {
+              "key": "Eb",
+              "altKey": "D#",
+              "notes": ["Eb", "F", "G", "Ab", "Bb", "C", "D", "Eb"],
+              "fingering": {
+                "lh": [3, 2, 1, 4, 3, 2, 1, 3],
+                "rh": [3, 1, 2, 3, 4, 1, 2, 3]
+              }
+            },
+            {
+              "key": "E",
+              "notes": ["E", "F#", "G#", "A", "B", "C#", "D#", "E"],
+              "fingering": {
+                "lh": [5, 4, 3, 2, 1, 3, 2, 1],
+                "rh": [1, 2, 3, 1, 2, 3, 4, 5]
+              }
+            },
+            {
+              "key": "F",
+              "notes": ["F", "G", "A", "Bb", "C", "D", "E", "F"],
+              "fingering": {
+                "lh": [5, 4, 3, 2, 1, 3, 2, 1],
+                "rh": [1, 2, 3, 4, 1, 2, 3, 4]
+              }
+            },
+            {
+              "key": "F#",
+              "altKey": "Gb",
+              "notes": ["F#", "G#", "A#", "B", "C#", "D#", "E#", "F#"],
+              "fingering": {
+                "lh": [4, 3, 2, 1, 3, 2, 1, 4],
+                "rh": [2, 3, 4, 1, 2, 3, 1, 2]
+              }
+            },
+            {
+              "key": "G",
+              "notes": ["G", "A", "B", "C", "D", "E", "F#", "G"],
+              "fingering": {
+                "lh": [5, 4, 3, 2, 1, 3, 2, 1],
+                "rh": [1, 2, 3, 1, 2, 3, 4, 5]
+              }
+            },
+            {
+              "key": "Ab",
+              "altKey": "G#",
+              "notes": ["Ab", "Bb", "C", "Db", "Eb", "F", "G", "Ab"],
+              "fingering": {
+                "lh": [3, 2, 1, 4, 3, 2, 1, 3],
+                "rh": [3, 4, 1, 2, 3, 1, 2, 3]
+              }
+            },
+            {
+              "key": "A",
+              "notes": ["A", "B", "C#", "D", "E", "F#", "G#", "A"],
+              "fingering": {
+                "lh": [5, 4, 3, 2, 1, 3, 2, 1],
+                "rh": [1, 2, 3, 1, 2, 3, 4, 5]
+              }
+            },
+            {
+              "key": "Bb",
+              "altKey": "A#",
+              "notes": ["Bb", "C", "D", "Eb", "F", "G", "A", "Bb"],
+              "fingering": {
+                "lh": [3, 2, 1, 4, 3, 2, 1, 3],
+                "rh": [2, 1, 2, 3, 1, 2, 3, 4]
+              }
+            },
+            {
+              "key": "B",
+              "notes": ["B", "C#", "D#", "E", "F#", "G#", "A#", "B"],
+              "fingering": {
+                "lh": [4, 3, 2, 1, 4, 3, 2, 1],
+                "rh": [1, 2, 3, 1, 2, 3, 4, 5]
+              }
+            }
+          ]
+        },
+        {
+          "id": "seventh-chord-arpeggios",
+          "type": "chords",
+          "name": "Seventh-chord arpeggios",
+          "durationSec": 180,
+          "pattern": "1-3-5-7, 3-5-7-9, then back down",
+          "items": [
+            {
+              "key": "C",
+              "chords": ["Cmaj7", "Cm7", "C7"]
+            },
+            {
+              "key": "Db",
+              "chords": ["Dbmaj7", "Dbm7", "Db7"]
+            },
+            {
+              "key": "D",
+              "chords": ["Dmaj7", "Dm7", "D7"]
+            },
+            {
+              "key": "Eb",
+              "chords": ["Ebmaj7", "Ebm7", "Eb7"]
+            },
+            {
+              "key": "E",
+              "chords": ["Emaj7", "Em7", "E7"]
+            },
+            {
+              "key": "F",
+              "chords": ["Fmaj7", "Fm7", "F7"]
+            },
+            {
+              "key": "F#",
+              "chords": ["F#maj7", "F#m7", "F#7"]
+            },
+            {
+              "key": "G",
+              "chords": ["Gmaj7", "Gm7", "G7"]
+            },
+            {
+              "key": "Ab",
+              "chords": ["Abmaj7", "Abm7", "Ab7"]
+            },
+            {
+              "key": "A",
+              "chords": ["Amaj7", "Am7", "A7"]
+            },
+            {
+              "key": "Bb",
+              "chords": ["Bbmaj7", "Bbm7", "Bb7"]
+            },
+            {
+              "key": "B",
+              "chords": ["Bmaj7", "Bm7", "B7"]
+            }
+          ]
+        },
+        {
+          "id": "minor-blues-scales",
+          "type": "scale",
+          "name": "Minor blues scales",
+          "scaleName": "Minor Blues",
+          "durationSec": 150,
+          "diagram": "keyboard",
+          "formula": [0, 3, 5, 6, 7, 10, 12],
+          "source": "https://www.pianoscales.org/blues.html",
+          "items": [
+            {
+              "key": "C",
+              "notes": ["C", "Eb", "F", "F#", "G", "Bb", "C"],
+              "fingering": {
+                "rh": [1, 2, 3, 4, 1, 3, 1]
+              }
+            },
+            {
+              "key": "C#",
+              "altKey": "Db",
+              "notes": ["C#", "E", "F#", "G", "G#", "B", "C#"],
+              "fingering": {
+                "rh": [2, 1, 2, 3, 4, 1, 2]
+              }
+            },
+            {
+              "key": "D",
+              "notes": ["D", "F", "G", "G#", "A", "C", "D"],
+              "fingering": {
+                "rh": [3, 1, 2, 3, 1, 2, 3]
+              }
+            },
+            {
+              "key": "D#",
+              "altKey": "Eb",
+              "notes": ["D#", "F#", "G#", "A", "A#", "C#", "D#"],
+              "fingering": {
+                "rh": [1, 2, 3, 1, 2, 3, 1]
+              }
+            },
+            {
+              "key": "E",
+              "notes": ["E", "G", "A", "A#", "B", "D", "E"],
+              "fingering": {
+                "rh": [3, 1, 2, 3, 1, 2, 3]
+              }
+            },
+            {
+              "key": "F",
+              "notes": ["F", "Ab", "Bb", "B", "C", "Eb", "F"],
+              "fingering": {
+                "rh": [1, 2, 3, 1, 2, 3, 1]
+              }
+            },
+            {
+              "key": "F#",
+              "altKey": "Gb",
+              "notes": ["F#", "A", "B", "C", "C#", "E", "F#"],
+              "fingering": {
+                "rh": [2, 1, 2, 3, 4, 1, 2]
+              }
+            },
+            {
+              "key": "G",
+              "notes": ["G", "Bb", "C", "Db", "D", "F", "G"],
+              "fingering": {
+                "rh": [2, 4, 1, 2, 3, 1, 2]
+              }
+            },
+            {
+              "key": "G#",
+              "altKey": "Ab",
+              "notes": ["G#", "B", "C#", "D", "D#", "F#", "G#"],
+              "fingering": {
+                "rh": [4, 1, 2, 1, 2, 3, 4]
+              }
+            },
+            {
+              "key": "A",
+              "notes": ["A", "C", "D", "D#", "E", "G", "A"],
+              "fingering": {
+                "rh": [3, 1, 2, 3, 1, 2, 3]
+              }
+            },
+            {
+              "key": "A#",
+              "altKey": "Bb",
+              "notes": ["A#", "C#", "D#", "E", "F", "G#", "A#"],
+              "fingering": {
+                "rh": [1, 2, 3, 1, 2, 3, 1]
+              }
+            },
+            {
+              "key": "B",
+              "notes": ["B", "D", "E", "F", "F#", "A", "B"],
+              "fingering": {
+                "rh": [2, 1, 2, 3, 4, 1, 2]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
