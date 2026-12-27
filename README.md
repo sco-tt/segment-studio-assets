@@ -8,7 +8,29 @@ https://sco-tt.github.io/segment-studio-assets/
 - `technical-warm-up/warm-ups.json`: the Technical Warm Up exercises that start a Practice Session. The app
   downloads this file once per launch and keeps the last good copy for when it's offline.
 
+- `tour/sample-videos.json`: the YouTube videos the first-launch tour can load as a sample song. The app tries
+  them in order and uses the first that plays.
+
 This repo stays public so GitHub Pages can serve it; the app's own repo can then be private.
+
+## Tour sample videos
+
+```jsonc
+{
+  "schemaVersion": 1,                    // the app ignores a version it doesn't know and uses its bundled list
+  "videos": [                            // tried in order; the first that plays is used
+    {
+      "id": "aAL16u2eCvw",               // YouTube video ID, 11 characters
+      "title": "…",                      // for people editing the file
+      "loop": { "start": 32, "end": 40 },// optional: a loop the tour sets
+      "speed": 0.75                      // optional: the speed the tour sets
+    }
+  ]
+}
+```
+
+A video belongs on the list when it allows embedding, plays without ads, and comes from a channel that's likely to
+stay up. List at least three, from more than one channel. Try a new one in the app before adding it.
 
 ## Technical Warm Up
 
