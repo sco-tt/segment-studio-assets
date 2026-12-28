@@ -32,6 +32,17 @@ This repo stays public so GitHub Pages can serve it; the app's own repo can then
 A video belongs on the list when it allows embedding, plays without ads, and comes from a channel that's likely to
 stay up. List at least three, from more than one channel. Try a new one in the app before adding it.
 
+The app keeps a copy of this file (`src/data/tour-videos.json` in segment-studio) for when it can't download it, so
+copy changes there too. Check the file before pushing (Node 18 or later, no install):
+
+```sh
+node scripts/check-tour-videos.mjs            # add --offline to skip asking YouTube
+```
+
+It checks the shape (11-character IDs, listed once, a loop's start before its end, speed 0.25–2), then asks
+YouTube's oEmbed endpoint about each video: embedding off or a deleted video fails the check. It can't see region
+blocks or ads.
+
 ## Technical Warm Up
 
 Exercises are grouped by instrument. In Settings, the app lets you pick an instrument, turn exercises on or
