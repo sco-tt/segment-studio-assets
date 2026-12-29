@@ -2,16 +2,21 @@
   "schemaVersion": 1,
   "videos": [
     {
+      "id": "LRCdSo2n_1w",
+      "title": "Bach: Well-Tempered Clavier I, Prelude and Fugue 15 in G major, BWV 860 (Kimiko Ishizaka, MuseScore channel)",
+      "loop": {
+        "start": 54,
+        "end": 61
+      },
+      "speed": 0.8
+    },
+    {
       "id": "aAL16u2eCvw",
       "title": "Bach: Well-Tempered Clavier I, Prelude and Fugue 2 in C minor, BWV 847 (Kimiko Ishizaka, MuseScore channel)"
     },
     {
       "id": "vd4Z-aUv8Yo",
       "title": "Bach: Well-Tempered Clavier I, Prelude and Fugue 10 in E minor, BWV 855 (Kimiko Ishizaka, MuseScore channel)"
-    },
-    {
-      "id": "LRCdSo2n_1w",
-      "title": "Bach: Well-Tempered Clavier I, Prelude and Fugue 15 in G major, BWV 860 (Kimiko Ishizaka, MuseScore channel)"
     },
     {
       "id": "Zj6wMOySPYQ",
